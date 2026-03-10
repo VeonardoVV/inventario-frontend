@@ -1,0 +1,26 @@
+.barrasuperior {
+    background: linear-gradient(90deg,#011638, #a50d0d);
+    /* background-color: #000000; */
+    /* background: linear-gradient(90deg, rgb(240, 135, 50) 0%, rgb(253, 217, 109) 100%); */
+    background-size: 400% 400%;
+    position: fixed;
+    color: rgb(255, 255, 255);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    align-items: center;
+}
+
+Link {
+    white-space: normal;
+}
+
+.mensaje {
+    background: rgb(255, 238, 0);
+    padding: 0px 10px;
+    color: black;
+}
